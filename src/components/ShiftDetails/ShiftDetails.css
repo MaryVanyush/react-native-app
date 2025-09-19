@@ -1,0 +1,355 @@
+.shift-details {
+  background: #f5f5f5;
+}
+
+.shift-details-header {
+  background: white;
+  padding: 16px 20px;
+  border-bottom: 1px solid #e0e0e0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.back-button {
+  background: none;
+  border: none;
+  color: #0066cc;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 8px 0;
+  font-family: inherit;
+  transition: color 0.2s ease;
+}
+
+.back-button:hover {
+  color: #0052a3;
+}
+
+.shift-details-content {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.company-section {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.company-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.company-logo-large {
+  width: 80px;
+  height: 80px;
+  border-radius: 12px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.company-info-large {
+  flex: 1;
+  min-width: 0;
+}
+
+.company-name-large {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0 0 8px 0;
+  line-height: 1.2;
+}
+
+.company-rating {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.rating-large {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.stars {
+  display: flex;
+  gap: 2px;
+}
+
+.star {
+  color: #ddd;
+  font-size: 16px;
+}
+
+.star.filled {
+  color: #ff9500;
+}
+
+.rating-value-large {
+  color: #1a1a1a;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.reviews-count-large {
+  color: #666;
+  font-size: 14px;
+}
+
+.work-info-section,
+.schedule-section,
+.location-section,
+.workers-section,
+.payment-section {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.work-info-section h2,
+.schedule-section h2,
+.location-section h2,
+.workers-section h2,
+.payment-section h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin: 0 0 16px 0;
+}
+
+.work-type-large {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.work-type-label {
+  color: #666;
+  font-size: 14px;
+}
+
+.work-type-value {
+  color: #1a1a1a;
+  font-size: 16px;
+  font-weight: 500;
+  padding: 12px 16px;
+  background: #f0f8ff;
+  border: 1px solid #e0f2ff;
+  border-radius: 8px;
+}
+
+.schedule-info {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.schedule-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.schedule-item:last-child {
+  border-bottom: none;
+}
+
+.schedule-label {
+  color: #666;
+  font-size: 14px;
+}
+
+.schedule-value {
+  color: #1a1a1a;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.location-info {
+  padding: 16px;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+.address-large {
+  color: #1a1a1a;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.workers-info {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.workers-stats {
+  display: flex;
+  gap: 24px;
+}
+
+.workers-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 16px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  flex: 1;
+}
+
+.stat-value {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1a1a1a;
+  line-height: 1;
+}
+
+.stat-label {
+  color: #666;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.workers-status-large {
+  padding: 12px 16px;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: 500;
+  font-size: 16px;
+}
+
+.workers-status-large.available {
+  background: #e8f5e8;
+  color: #2e7d32;
+}
+
+.workers-status-large.full {
+  background: #fff3e0;
+  color: #f57c00;
+}
+
+.payment-info {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.main-price {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #00c853, #4caf50);
+  border-radius: 12px;
+  color: white;
+}
+
+.price-value-large {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.price-label-large {
+  font-size: 16px;
+  opacity: 0.9;
+  margin-top: 4px;
+}
+
+.bonus-price {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  background: #fff3e0;
+  border-radius: 8px;
+}
+
+.bonus-label {
+  color: #f57c00;
+  font-weight: 500;
+}
+
+.bonus-value {
+  color: #f57c00;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.promotion-badge {
+  background: linear-gradient(135deg, #ff6b35, #ff8e53);
+  color: white;
+  padding: 16px 20px;
+  border-radius: 12px;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(255, 107, 53, 0.3);
+}
+
+@media (max-width: 768px) {
+  .shift-details-content {
+    padding: 16px 12px;
+    gap: 16px;
+  }
+
+  .company-section,
+  .work-info-section,
+  .schedule-section,
+  .location-section,
+  .workers-section,
+  .payment-section {
+    padding: 20px 16px;
+  }
+
+  .company-header {
+    flex-direction: column;
+    text-align: center;
+    gap: 12px;
+  }
+
+  .company-logo-large {
+    width: 60px;
+    height: 60px;
+  }
+
+  .company-name-large {
+    font-size: 20px;
+  }
+
+  .schedule-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+
+  .workers-stats {
+    gap: 16px;
+  }
+
+  .workers-stat {
+    padding: 12px;
+  }
+
+  .stat-value {
+    font-size: 24px;
+  }
+
+  .price-value-large {
+    font-size: 28px;
+  }
+}
